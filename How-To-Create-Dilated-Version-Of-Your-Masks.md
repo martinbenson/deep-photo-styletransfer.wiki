@@ -2,7 +2,7 @@
 
 When using your masks, you may find that sometimes the "edges" between different regions may be interfere with your final output. To solve this issue, you can use the GIMP G'MIC Interactive Foreground Extraction tool. 
 
-For this example, I am going to use a mask that I created in a previous guide: 
+For this example, I am going to use [a mask that I created in a previous guide](https://github.com/martinbenson/deep-photo-styletransfer/wiki/How-To-Make-Image-Masks): 
 
 ![](https://i.imgur.com/uVxQSH7.png)
 
