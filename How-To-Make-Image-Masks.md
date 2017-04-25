@@ -24,11 +24,14 @@ There are a variety of GIMP tools we can use to construct the mask images, but n
 
 Load the image into GIMP, and navigate to the Interactive Foreground Extraction tool located at: `Filters->G’MIC->Contours->Extract foreground [interactive]`.
 
-Use the default settings for the tool and select "ok": 
+Use the default settings for the tool and select "Ok": 
 
 ![](https://i.imgur.com/RtbZ2J1.png)
 
-After selecting ok, a window will pop up with your image like this: 
+After selecting "Ok", a window will pop up with your image like this: 
 
 ![](https://i.imgur.com/9B85C6o.png)
 
+Now left click on the areas of the image containing what you want to "keep" to create green dots. Right click on the areas that represent a different object, or separate region of the image, to create a red dot. Place a few of each kind of colored dots on your image like so: 
+
+![](https://i.imgur.com/XDyXib9.png)
