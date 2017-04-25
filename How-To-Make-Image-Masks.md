@@ -12,4 +12,10 @@ Once you have installed GIMP, and the G'MIC plug-in, you are ready to begin maki
 
 For this guide, we'll use this photo from NASA's website: https://www.nasa.gov/sites/default/files/thumbnails/image/getz_photo_2016310_lrg.jpg
 
+There are a variety of GIMP tools we can use to construct the mask images, but non of them are perfect: 
+
+* [GIMP Selection Tool](https://docs.gimp.org/en/gimp-tools-selection.html)
+
+* [GIMP Threshold Tool](https://docs.gimp.org/en/gimp-tool-threshold.html)
+
 
