@@ -1,5 +1,9 @@
 ---
 
+# How To Create Image Masks With Free And Open Source Tools:
+
+---
+
 Requirements: 
 
 * [GIMP](https://www.gimp.org/)
