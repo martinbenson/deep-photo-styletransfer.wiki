@@ -28,4 +28,6 @@ When you are satisfied with the lines, click on the inside to fully select the t
 
 ![](https://i.imgur.com/z7kUJgh.png)
 
+Now, while the area is still selected, fill the area with whatever color you like using: `Edit → Fill with FG Color`.
+
 ---
