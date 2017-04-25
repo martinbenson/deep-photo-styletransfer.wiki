@@ -95,3 +95,9 @@ Zooming in on larger images can help find bad pixel colors that you can't normal
 ![](https://i.imgur.com/NujhCer.png)
 
 
+## **Step 4:**
+
+Save your GIMP project so that you can come back to in the future if you want more mask regions. To create more mask regions, drag your original image into the layers tab, make your color layers invisible  and save the project again. Exit completely out of GIMP and then reload your GIMP project file: 
+
+![](https://i.imgur.com/1yIgXRz.png)
+
