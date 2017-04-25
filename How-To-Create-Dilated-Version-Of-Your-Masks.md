@@ -40,7 +40,7 @@ After you are satisfied with your dot placement, press the "Enter" key:
 
 ![](https://i.imgur.com/uYARMDL.png)
 
-Now the light blue layer is sort of ruined, but we can easily fix that later on. One of the two newly created layers should have a border like line of the other region on it: 
+Now the light blue layer is sort of ruined, but we can easily fix that later on. Remove the visibility from this broken color region layer as we don't need to see it at the moment. One of the two newly created layers should have a border like line of the other region on it: 
 
 ![](https://i.imgur.com/fAVewga.png)
 
