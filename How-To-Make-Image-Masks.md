@@ -40,4 +40,22 @@ Then press the "Spacebar" key to see how well the algorithm was able to separate
 
 ![](https://i.imgur.com/JcfhJNm.png)
 
+In the Example image, it worked pretty good but failed to include a darker area on the ice sheet. To fix this, you can place another green dot on the area:
+
+![](https://i.imgur.com/VWn6iiD.png)
+
+Then press the spacebar key again to calculate the new selected area:
+
+![](https://i.imgur.com/EAZd2Gv.png)
+
+When you have the area you want selected, and don't need to change the dot locations, then you can press the 'Enter" key to process the changes permanently. The process may take a short amount of time to complete, but when it's done, you will have two new layers. One layer is the area selected by the green dots, and the other layer is the area selected by the red dots: 
+
+![](https://i.imgur.com/lVKIS3F.png)
+
+
+
+
+
+
+
 
