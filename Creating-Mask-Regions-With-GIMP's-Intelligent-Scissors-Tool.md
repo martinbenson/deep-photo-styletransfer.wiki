@@ -44,8 +44,25 @@ Now, navigate to the Threshold Alpha tool, located at: `Layer â†’ Transparency â
 
 ![](https://i.imgur.com/XaVAWXl.png)
 
-Either use the slider, or change the number value to `0`. This is because we don't want any transparency in our mask image: 
+Either use the slider, or change the number value to `0`, then select "Ok". This is because we don't want any transparency in our mask image.: 
 
 ![](https://i.imgur.com/AajGsZd.png)
+
+
+You may need to use the Color Threshold tool after removing the transparent pixels, to correct the colors so that you can easily replace them with whatever color you like. 
+
+
+You can now save this mask object as it's own `.png` image for later use:
+
+![](https://i.imgur.com/RJ9LANw.png)
+
+
+You can then drag the `.png` image featuring only the 1 mask region and a transparent background, into another GIMP mask project file that is using the same original image. Make sure to adjust the layer order so that your new mask region is visible: 
+
+![](https://i.imgur.com/jEZ6LNZ.png) 
+
+Once you've colored each layer's region(s) to your liking, then you can save your image as a new mask image:
+
+![](https://i.imgur.com/QAOyLCW.png)
 
 ---
