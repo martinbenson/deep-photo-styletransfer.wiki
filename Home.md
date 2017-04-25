@@ -6,3 +6,7 @@ Welcome to the deep-photo-styletransfer wiki!
 * Deep-Photo-Style Transfer is based on [Neural-Style](https://github.com/jcjohnson/neural-style/)'s code, and as such, one can gain valuable knowledge on how to produce better output images, from the [Neural-Style Wiki](https://github.com/jcjohnson/neural-style/wiki).
 
 * We should put together a repository of user made masks for everyone else to use and experiment with.
+
+* [How To Create Image Masks With Free And Open Source Tools](https://github.com/martinbenson/deep-photo-styletransfer/wiki/How-To-Make-Image-Masks)
+
+* [Mask Creation Errors](https://github.com/martinbenson/deep-photo-styletransfer/wiki/Mask-Creation-Errors)
