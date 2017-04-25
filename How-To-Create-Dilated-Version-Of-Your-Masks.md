@@ -2,6 +2,10 @@
 
 When using your masks, you may find that sometimes the "edges" between different regions may be interfere with your final output. To solve this issue, you can use the GIMP G'MIC Interactive Foreground Extraction tool. 
 
+For this example, I am going to use a mask that I created in a previous guide: 
+
+![](https://i.imgur.com/uVxQSH7.png)
+
 Load your previously created mask image into GIMP: 
 
 ![](https://i.imgur.com/PFqjVAp.png)
