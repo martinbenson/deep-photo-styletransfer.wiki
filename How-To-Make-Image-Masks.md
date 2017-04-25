@@ -71,3 +71,16 @@ You have two choices here, either `0` for value 1 and `255` for value 2 (white),
 </p>
 
 
+Now repeat the Threshold tool step for the other layer as well: 
+
+![](https://i.imgur.com/oWPp7VP.png)
+
+After using the threshold tool, you can change the white or black color into whatever color you want using the Bucket Fill Tool: 
+
+![](https://i.imgur.com/LX71Lpf.png)
+
+
+
+
+
+
