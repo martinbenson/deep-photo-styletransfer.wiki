@@ -35,3 +35,9 @@ After selecting "Ok", a window will pop up with your image like this:
 Now left click on the areas of the image containing what you want to "keep" to create green dots. Right click on the areas that represent a different object, or separate region of the image, to create a red dot. Place a few of each kind of colored dots on your image like so: 
 
 ![](https://i.imgur.com/XDyXib9.png)
+
+Then press the "Spacebar" key to see how well the algorithm was able to separate the objects as you intended: 
+
+![](https://i.imgur.com/JcfhJNm.png)
+
+
