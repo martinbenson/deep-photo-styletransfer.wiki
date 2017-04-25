@@ -11,4 +11,6 @@ Welcome to the deep-photo-styletransfer wiki!
 
 * [How To Create Dilated Version Of Your Masks](https://github.com/martinbenson/deep-photo-styletransfer/wiki/How-To-Create-Dilated-Version-Of-Your-Masks)
 
+* [Creating Mask Regions With GIMP's Intelligent Scissors Tool](https://github.com/martinbenson/deep-photo-styletransfer/wiki/Creating-Mask-Regions-With-GIMP's-Intelligent-Scissors-Tool)
+
 * [Mask Creation Errors](https://github.com/martinbenson/deep-photo-styletransfer/wiki/Mask-Creation-Errors)
