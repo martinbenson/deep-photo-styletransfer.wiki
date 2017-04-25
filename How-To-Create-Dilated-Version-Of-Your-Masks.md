@@ -2,8 +2,6 @@
 
 When using your masks, you may find that sometimes the "edges" between different regions may be interfere with your final output. To solve this issue, you can use the GIMP G'MIC Interactive Foreground Extraction tool. 
 
-## **Step 1:**
-
 Load your previously created mask image into GIMP: 
 
 ![](https://i.imgur.com/PFqjVAp.png)
@@ -40,6 +38,20 @@ Now we can fix the light blue region. Create a new layer with the default values
 
 ![](https://i.imgur.com/7Q9yVhQ.png)
 
- 
+Fill this new layer entirely with the color from the broken layer: 
+
+![](https://i.imgur.com/LrmUd6T.png)
+
+Then adjust the layer order so that the layer filled completely with an entire color, is under your positively dilated color region:
+
+![](https://i.imgur.com/0Ut7u2M.png)
+
+Now you can save your newly dilated mask: 
+
+![](https://i.imgur.com/f3Gme0v.png)
+
+The newly dilated mask from my example guide:
+
+![](https://i.imgur.com/bQfJdg4.png)
 
 ---
