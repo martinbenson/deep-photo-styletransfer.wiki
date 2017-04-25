@@ -20,4 +20,12 @@ There are a variety of GIMP tools we can use to construct the mask images, but n
 
 * GIMP G'MIC Interactive Foreground Extraction tool
 
+**Step 1:**
+
+Load the image into GIMP, and navigate to the Interactive Foreground Extraction tool located at: `Filters->G’MIC->Contours->Extract foreground [interactive]`.
+
+Use the default settings for the tool: 
+
+![](https://i.imgur.com/RtbZ2J1.png)
+
 
