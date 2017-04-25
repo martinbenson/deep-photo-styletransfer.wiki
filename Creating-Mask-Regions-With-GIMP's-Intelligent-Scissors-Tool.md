@@ -30,4 +30,22 @@ When you are satisfied with the lines, click on the inside to fully select the t
 
 Now, while the area is still selected, fill the area with whatever color you like using: `Edit → Fill with FG Color`.
 
+![](https://i.imgur.com/1jxyg1o.png)
+
+Click the little "eye" on the locked layer with the original image to remove the original image from view, so that you can see your collection more clearly: 
+
+![](https://i.imgur.com/QZzOmqO.png)
+
+Then deselect the colored area. Look for any issues like color, or transparent pixels: 
+
+![](https://i.imgur.com/UUTgpX2.png) 
+
+Now, navigate to the Threshold Alpha tool, located at: `Layer → Transparency → Threshold Alpha`:
+
+![](https://i.imgur.com/XaVAWXl.png)
+
+Either use the slider, or change the number value to `0`. This is because we don't want any transparency in our mask image: 
+
+![](https://i.imgur.com/AajGsZd.png)
+
 ---
