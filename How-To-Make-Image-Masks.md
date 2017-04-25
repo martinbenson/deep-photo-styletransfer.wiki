@@ -59,7 +59,11 @@ Duplicate the layer you intend to work with first so that you have it as referen
 
 ![](https://i.imgur.com/LVKTxHF.png)
 
+Now select the layer you are working with, and navigate the the Threshold Tool, and select it: 
 
+![](https://i.imgur.com/i5PY9Vb.png)
+
+You have two choices here, either `0` for value 1 and `255` for value 2 (white), or `255` for both values (black).
 
 
 
