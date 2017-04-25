@@ -75,7 +75,7 @@ Now repeat the Threshold tool step for the other layer as well:
 
 ![](https://i.imgur.com/oWPp7VP.png)
 
-After using the threshold tool, you can change the white or black color into whatever color you want using the Bucket Fill Tool: 
+After using the threshold tool, you can change the white or black color into whatever color you want using the Bucket Fill Tool. You should also click on the little "eye" above your unmodified backup layers, so that they are no longer visible:
 
 ![](https://i.imgur.com/LX71Lpf.png)
 
