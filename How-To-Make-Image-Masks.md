@@ -53,6 +53,11 @@ When you have the area you want selected, and don't need to change the dot locat
 ![](https://i.imgur.com/lVKIS3F.png)
 
 
+## **Step 2:**
+
+Duplicate the layer you intend to work with first so that you have it as reference, and backup for later: 
+
+![](https://i.imgur.com/LVKTxHF.png)
 
 
 
