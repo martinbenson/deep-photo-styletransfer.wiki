@@ -84,5 +84,14 @@ Now, save you new mask as a ".png" image:
 ![](https://i.imgur.com/QrwOyCO.png)
 
 
+## **Step 3:** 
+
+Examine your mask in another image viewing program for any colored pixels that should not belong. When working with more regions than 2, this step is crucial for preventing unwanted DeepDream like effects: 
+
+![](https://i.imgur.com/iVLaL6f.png)
+
+Zooming in on larger images can help find bad pixel colors that you can't normally see: 
+
+![](https://i.imgur.com/NujhCer.png)
 
 
