@@ -63,8 +63,11 @@ Now select the layer you are working with, and navigate the the Threshold Tool, 
 
 ![](https://i.imgur.com/i5PY9Vb.png)
 
-You have two choices here, either `0` for value 1 and `255` for value 2 (white), or `255` for both values (black).
+You have two choices here, either `0` for value 1 and `255` for value 2 (white), or `255` for both values (black). Your color choice here does not matter, as you can easily change it later on: 
 
-
+<p align='center'>
+  <img src='https://i.imgur.com/SF1hgpS.png' height='194' width='290'/>
+  <img src='https://i.imgur.com/8cnzD1A.png' height='194' width='290'/>
+</p>
 
 
