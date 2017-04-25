@@ -16,4 +16,30 @@ Change the default value for the "dilations" to a negative number. I tend to put
 
 ![](https://i.imgur.com/FFJo6QB.png)
 
+Places your green dots on the color region you want to negatively dilate, and your red dots on the color region that you want to positively dilated. In this case, I want to make the ice sheet region to not have any trace of the water region, so I want to negatively dilate my light blue region: 
+
+![](https://i.imgur.com/kWRjiGL.png)
+
+Then press spacebar to see if you need to modify your dot placement (In my case, it worked perfectly so I don't need to make modifications):
+
+![](https://i.imgur.com/0tStbG6.png)
+
+After you are satisfied with your dot placement, press the "Enter" key: 
+
+![](https://i.imgur.com/uYARMDL.png)
+
+Now the light blue layer is sort of ruined, but we can easily fix that later on. One of the two newly created layers should have a border like line of the other region on it: 
+
+![](https://i.imgur.com/fAVewga.png)
+
+Color that border line to match the associated mask color region: 
+
+![](https://i.imgur.com/duujj0c.png)
+
+Now we can fix the light blue region. Create a new layer with the default values so that it remains the correct size: 
+
+![](https://i.imgur.com/7Q9yVhQ.png)
+
+ 
+
 ---
