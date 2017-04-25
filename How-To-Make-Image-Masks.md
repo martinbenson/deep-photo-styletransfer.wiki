@@ -18,4 +18,6 @@ There are a variety of GIMP tools we can use to construct the mask images, but n
 
 * [GIMP Threshold Tool](https://docs.gimp.org/en/gimp-tool-threshold.html)
 
+* GIMP G'MIC Interactive Foreground Extraction tool
+
 
