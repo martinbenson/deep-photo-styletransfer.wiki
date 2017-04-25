@@ -6,6 +6,16 @@ For this example, I am going to use [a mask that I created in a previous guide](
 
 ![](https://i.imgur.com/uVxQSH7.png)
 
+Looking at the mask compared to the image, we can see the boundary between the ice sheet and the water/ocean:
+
+![](https://www.nasa.gov/sites/default/files/thumbnails/image/getz_photo_2016310_lrg.jpg)
+
+For this guide, we want to make sure that only the ice sheet region will be transferred, and we don't want to use the ocean region. If you want to use the ocean region with a dilated mask, you will have to repeat the steps in this guide for the ocean region. The number of color regions and steps will depend on the number of regions in your mask image. 
+
+
+---
+
+
 Load your previously created mask image into GIMP: 
 
 ![](https://i.imgur.com/PFqjVAp.png)
