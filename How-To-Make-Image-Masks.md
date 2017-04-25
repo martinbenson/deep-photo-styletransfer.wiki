@@ -98,6 +98,8 @@ Zooming in on larger images can help find bad pixel colors that you can't normal
 
 ![](https://i.imgur.com/NujhCer.png)
 
+Make sure to fix any incorrect colors before using the mask.
+
 
 ## **Step 4:**
 
