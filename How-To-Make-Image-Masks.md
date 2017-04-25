@@ -108,3 +108,5 @@ Save your GIMP project so that you can come back to in the future if you want mo
 ![](https://i.imgur.com/1yIgXRz.png)
 
 Because you reloaded GIMP, the dots you placed in step 1 are now gone. So you can open up the Interactive Foreground Extraction tool and start working with different regions. Because you have already created the two main regions, you may only need one of the two layers produced by the tool. Repeat step 2 with the new layer and color however you like. 
+
+---
