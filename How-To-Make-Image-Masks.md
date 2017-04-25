@@ -79,7 +79,9 @@ After using the threshold tool, you can change the white or black color into wha
 
 ![](https://i.imgur.com/LX71Lpf.png)
 
+Now, save you new mask as a ".png" image: 
 
+![](https://i.imgur.com/QrwOyCO.png)
 
 
 
