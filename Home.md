@@ -9,4 +9,6 @@ Welcome to the deep-photo-styletransfer wiki!
 
 * [How To Create Image Masks With Free And Open Source Tools](https://github.com/martinbenson/deep-photo-styletransfer/wiki/How-To-Make-Image-Masks)
 
+* [How To Create Dilated Version Of Your Masks](https://github.com/martinbenson/deep-photo-styletransfer/wiki/How-To-Create-Dilated-Version-Of-Your-Masks)
+
 * [Mask Creation Errors](https://github.com/martinbenson/deep-photo-styletransfer/wiki/Mask-Creation-Errors)
