@@ -9,7 +9,7 @@ Welcome to the deep-photo-styletransfer wiki!
 
 * [How To Create Image Masks With Free And Open Source Tools](https://github.com/martinbenson/deep-photo-styletransfer/wiki/How-To-Make-Image-Masks)
 
-* [How To Create Dilated Versions Of Your Masks](https://github.com/martinbenson/deep-photo-styletransfer/wiki/How-To-Create-Dilated-Version-Of-Your-Masks)
+* [How To Create Dilated Versions Of Your Masks](https://github.com/martinbenson/deep-photo-styletransfer/wiki/How-To-Create-Dilated-Versions-Of-Your-Masks)
 
 * [Creating Mask Regions With GIMP's Intelligent Scissors Tool](https://github.com/martinbenson/deep-photo-styletransfer/wiki/Creating-Mask-Regions-With-GIMP's-Intelligent-Scissors-Tool)
 
